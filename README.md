@@ -2,14 +2,21 @@
 
 欢迎来访我的GitHub
 
-这里是户山兔兔，你也可以叫我Daniel_Lin.因为兴趣自学了一些Bot相关的开发 
+这里是Daniel兔兔，你也可以叫我Daniel_Lin/Danieluu/户山兔兔.因为兴趣自学了一些代码喵。 
 
 ![](https://snake.danieluu.top/snake.svg)
 
-![](https://img.shields.io/badge/NodeJS-18.0-Green?style=for-the-badge&logo=Javascript&logoColor=Green)
+喜欢折腾有趣的事物，把东西改造成想要的样子。心情好也许就会提交一些有趣的东西。
+
+欢迎和我一起探讨问题！
+
+```
+QQ：2370408621
+Email: me@danieluu.top
+```
 
 这是我的个人主页: https://Danieluu.top/
 
 [![Daniel's GitHub stats](https://github-stats-extended.vercel.app/api?username=danieltoyama)](https://github.com/stats-organization/github-stats-extended)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=DanielToyama&layout=compact&langs_count=7&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=DanielToyama&layout=compact&langs_count=7&theme=light_github)
 
